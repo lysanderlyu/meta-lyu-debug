@@ -1,0 +1,11 @@
+[Unit]
+Description=System Reboot Analyzer
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/reboot-analyze
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
